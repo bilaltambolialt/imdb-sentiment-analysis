@@ -1,0 +1,8 @@
+streamlit>=1.30.0
+pandas>=2.0.0
+numpy>=1.22.4
+scikit-learn>=1.0.0
+joblib>=1.2.0
+beautifulsoup4>=4.11.0
+plotly>=5.15.0
+pyarrow>=10.0.0
